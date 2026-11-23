@@ -7,14 +7,14 @@ import PromoSiteWebForm from "@/components/promo/PromoSiteWebForm";
 import AfficheCard from "@/components/promo/AfficheCard";
 
 const AFFICHES = [
-  { src: "/images/promo/affiche-promo-site-web.jpg", alt: "Affiche Promo Site Web 50 000 F CFA — KEKELI Creative Agency" },
-  { src: "/images/promo/affiche-site-ecommerce.png", alt: "Affiche Site E-commerce à partir de 50 000 F CFA — KEKELI Creative Agency" },
+  { src: "/images/promo/PROMO SITE WEB 50.000.png", alt: "Affiche Promo Site Web 50 000 F CFA — KEKELI Creative Agency" },
+  { src: "/images/promo/PROMO SITE WEB 50.000 2.png", alt: "Affiche Site E-commerce à partir de 50 000 F CFA — KEKELI Creative Agency" },
 ];
 
 export const metadata: Metadata = {
   title: "Promo Site Web à partir de 50 000 F CFA",
   description:
-    "Offre limitée du 22 septembre au 22 octobre : obtenez votre site web professionnel à partir de 50 000 F CFA avec KEKELI Creative Agency. Adapté mobile, bouton WhatsApp, nom de domaine et hébergement offerts.",
+    "Offre limitée du 17 novembre au 25 décembre : obtenez votre site web professionnel à partir de 50 000 F CFA avec KEKELI Creative Agency. Adapté mobile, bouton WhatsApp, nom de domaine et hébergement offerts.",
 };
 
 const BENEFITS = [
@@ -48,7 +48,7 @@ export default function PromoSiteWebPage() {
 
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <FadeIn direction="down">
-            <Badge variant="gold" className="mb-6">🔥 Offre limitée · Du 22 septembre au 22 octobre</Badge>
+            <Badge variant="gold" className="mb-6">🔥 Offre limitée · Du 17 novembre au 25 décembre</Badge>
           </FadeIn>
           <FadeIn direction="up" delay={0.1}>
             <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl text-white leading-[1.1] mb-6">
