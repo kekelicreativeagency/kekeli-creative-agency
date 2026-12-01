@@ -2,7 +2,7 @@
 ## Tout ce que personne ne t'a dit — Édition 2025
 
 **Par KEKELI Creative Agency — Dakar, Sénégal**
-*kekeli-agency.com · contact@kekeli-agency.com*
+*www.kekelicreativeagency.com · contact@kekelicreativeagency.com*
 
 ---
 
@@ -665,7 +665,7 @@ Tu as maintenant les clés. Le reste dépend de ta discipline et de ta constance
 
 **KEKELI Creative Agency**
 Dakar, Sénégal
-kekeli-agency.com | contact@kekeli-agency.com
+www.kekelicreativeagency.com | contact@kekelicreativeagency.com
 
 *© 2025 KEKELI Creative Agency — Tous droits réservés*
 *Ce guide peut être partagé librement à condition de mentionner la source*

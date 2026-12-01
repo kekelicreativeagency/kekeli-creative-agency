@@ -2,7 +2,7 @@
 ## Être vu, être choisi, être incontournable — Édition 2025
 
 **Par KEKELI Creative Agency — Dakar, Sénégal**
-*kekeli-agency.com · contact@kekeli-agency.com*
+*www.kekelicreativeagency.com · contact@kekelicreativeagency.com*
 
 ---
 
@@ -742,7 +742,7 @@ Ce guide t'a donné les outils. La différence entre ceux qui réussissent et le
 
 **KEKELI Creative Agency**
 Dakar, Sénégal
-kekeli-agency.com | contact@kekeli-agency.com
+www.kekelicreativeagency.com | contact@kekelicreativeagency.com
 
 *© 2025 KEKELI Creative Agency — Tous droits réservés*
 *Ce guide peut être partagé librement à condition de mentionner la source*
